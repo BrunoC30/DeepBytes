@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/resposividade.css">
+    <title>darkBytes</title>
+</head>
+<body>
+    <header>
+        <div class="topTitle">
+            <h1>Deepbytes</h1>
+        </div>
+        <nav id="navBar">
+            <button id="left">&lt</button>
+            <h1 id="tituloheader">introdução</h1>
+            <button id="right">&gt</button>
+        </nav>
+    </header>
+    <main>
+        <section id="introdução">
+            <div class="capa">
+                <p id="fraseAcao">Você não está <span>Seguro</span> na internet</p>
+                <img src="imgs/hero.jpg" alt="você não está seguro na internet" id="hero">
+            </div>
+            <div class="leitura">
+             <div class="divisor"></div>   
+             <h1>Seja muito Bem vindo(a)</h1>
+            <p>
+                O DeepBytes é um bestiário digital dedicado às entidades mais perigosas da computação moderna. Aqui, cada malware é tratado como uma criatura com comportamentos, métodos de ataque e níveis de ameaça próprios.
+            </p>
+
+            <p>
+                De vírus clássicos até ransomwares capazes de sequestrar sistemas inteiros, este guia foi criado para explorar como essas ameaças funcionam — e, principalmente, como evitá-las.
+            </p>
+
+            <p>
+                Mas não se preocupe:
+                você não precisa ser um especialista para sobreviver.
+            </p>
+            </div>
+            <div class="centralizar">
+                <button id="explorar">Explorar</button>
+            </div>
+        </section>
+        <section id="bestiario" class="hide">
+
+            <div class="card"
+            data-subclasse="o infestador"
+            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
+            data-eventos="melissa(1999),MyDoom(2004)"
+            data-perigo="+ + +"
+            >
+                <h3 class="nomeMalware">Vírus</h3>
+                <img src="imgs/malwares/virus.jpg" alt="malware" class="imgMalware">
+                <p class="perigo">Perigo: <span>+ + +</span> </p>
+            </div>
+
+            <div class="card"
+            data-subclasse="o sesquestrador"
+            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
+            data-eventos="melissa(1999),MyDoom(2004)"
+            data-perigo="+ + +"
+            >
+                <h3 class="nomeMalware">RansomWare</h3>
+                <img src="imgs/malwares/RansomWare.jpg" alt="malware" class="imgMalware">
+                <p class="perigo">Perigo: <span>+ + +</span> </p>
+            </div>
+
+            <div class="card"
+            data-subclasse="o traidor"
+            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
+            data-eventos="melissa(1999),MyDoom(2004)"
+            data-perigo="+ + + + +"
+            >
+                <h3 class="nomeMalware">Trojan</h3>
+                <img src="imgs/malwares/trojan.jpg" alt="malware" class="imgMalware">
+                <p>Perigo: <span class="perigo">+ + + + +</span> </p>
+            </div>
+
+            <div class="card"
+            data-subclasse="o escondido"
+            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
+            data-eventos="melissa(1999),MyDoom(2004)"
+            data-perigo="+ + +"
+            >
+                <h3 class="nomeMalware">SpyWare</h3>
+                <img src="imgs/malwares/spyware.jpg" alt="malware" class="imgMalware">
+                <p class="perigo">Perigo: <span>+ + +</span> </p>
+            </div>
+
+            <div class="card"
+            data-subclasse="a praga"
+            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
+            data-eventos="melissa(1999),MyDoom(2004)"
+            data-perigo="+ + +"
+            >
+                <h3 class="nomeMalware">Worm</h3>
+                <img src="imgs/malwares/worm.jpg" alt="malware" class="imgMalware">
+                <p class="perigo">Perigo: <span>+ + + +</span> </p>
+            </div>
+
+        </section>
+    </main>
+</body>
+<script src="scripts/animation.js" type="module"></script>
+<script src ="scripts/script.js" type="module"></script>
+</html>

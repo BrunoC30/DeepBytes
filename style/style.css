@@ -1,0 +1,181 @@
+*{
+    margin:0;
+    padding:0;
+}
+:root{
+    --header1:#44AC60;
+    --header2:#084C1C;
+    --line:#ffff;
+    --line2:#c8d6c8;
+}
+body{
+    background-color: black;
+    color:rgb(0, 182, 61);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100dvh;
+}
+.topTitle{
+    display: flex;
+    justify-content: center;
+    background-color: var(--header1);
+    color: var(--header2);
+    min-height: 50px;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--header2);
+}
+nav button{
+    cursor: pointer;
+    border:none;
+    background-color:#084c1c00;
+    color:var(--header1);
+    font-size: 1.6rem;
+    font-weight:bold;
+}
+
+section{
+    color:var(--line);
+    display: flex;
+    flex-direction: column;
+}
+.leitura{
+    padding:  0 0 0 20px;
+}
+/*SESSÃO DE INTRODUÇÃO*/
+#fraseAcao{
+    top:120px;
+    width: 210px;
+    font-size: 1.2rem;
+    text-align: center;
+    position: absolute;
+    color:var(--line);
+}
+#fraseAcao span{
+    color:#1bd64d;
+    font-weight: bold;
+}
+.capa{
+    display: flex;
+    justify-content: center;
+}
+#hero{
+    height: auto;
+    width: 100%;
+    max-width: 800px;
+}
+.divisor{
+    margin: 0 0 20px 0;
+    width: 90%;
+    height: 3px;
+    border-top: dashed var(--line);
+}
+h1{
+    margin: 0 0 10px 0;
+}
+p{
+    color:var(--line2);
+    font-size: 1.1rem;
+    margin: 0 0 15px 0;
+    width: 90%;
+}
+.centralizar{
+    margin: 20px 0 0 0;
+    position: relative;
+    display:flex;
+    justify-content: center;
+}
+#explorar{
+    height: 80px;
+    width: 150px;
+    border-radius: 12px;
+    background-color: #0000;
+    color:#1bd64d;
+    font-size: 1.2rem;
+    border: solid 2px #1bd64d;
+    box-shadow: #1bd64d 0 0 10px;
+}
+/* BESTIARIO*/
+#bestiario{
+   margin: 40px 0 40px 0;
+   align-items: center;
+   gap:40px;
+}
+.card{
+    position:relative;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    max-height: 500px;
+    min-height: 225px;
+    
+    width: 85%;
+    min-width: 281px;
+    max-width: 450px;
+
+    background-color: #0000;
+    border-radius: 12px;
+    border: solid #1bd64d 3px;
+    padding-bottom: 10px;
+}
+.nomeMalware{
+    position:absolute;
+    top:5px;
+    color:#1bd64d;
+    font-size: 1.4rem;
+}
+.imgMalware{
+    height: auto;
+    width: 70%;
+}
+.perigo{
+position:absolute;
+bottom:5px;
+font-weight: bolder;
+}
+
+/*NAVBAR CARD*/
+#exit{
+    position:absolute;
+    left:10px;
+}
+#navBarCard{
+    position:relative;
+    justify-content: center;
+    align-items: center;
+}
+
+.hide{
+    display:none;
+}
+/*CARD*/
+.malwareCard{
+    display: flex;
+    flex-direction: column;
+}
+.cardName{
+    margin:0;
+}
+#bigImg{
+    height: auto;
+    width: 350px;
+}
+
+.subDados{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.divPerigo{
+    display: flex;
+    justify-content: space-between;
+}
+.perigoDado{
+font-size: 1.4rem;
+font-weight: bolder;
+}
+.cardsubclasse{
+    text-align: center;
+    color:#854fcc;
+}
