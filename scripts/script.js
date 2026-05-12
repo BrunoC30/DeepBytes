@@ -77,9 +77,9 @@ function paginar(){
 }
 
 function checarRetorno(){
-    let condicao = JSON.parse(localStorage.getItem("trafego"));
+    let condicao = JSON.parse(localStorage.getItem("trafego")) || {};
     
-        if(condicao.intro===null){
+        if(condicao.intro===undefined || condicao.intro===null){
             localStorage.setItem("trafego", JSON.stringify({intro:true}));
         }else if(condicao.intro===false){
             paginar();
