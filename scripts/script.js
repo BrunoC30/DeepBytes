@@ -1,6 +1,7 @@
 //importações
 
-import { EfeitoHacker } from "./animation.js";
+import { EfeitoHacker, medidorPerigo } from "./animation.js";
+
 
 const titulo = document.querySelector("#tituloheader");
 const navButtons = document.querySelectorAll("#navBar button");
@@ -26,6 +27,7 @@ explorar.addEventListener("click",()=>{
 
 
 cards.forEach(card=>{
+    //envio de dados
     card.addEventListener("click",()=>{
         let nomeMalware = card.querySelector(".nomeMalware").textContent;
         let img = card.querySelector(".imgMalware").src;
@@ -34,8 +36,7 @@ cards.forEach(card=>{
         let descricao = card.dataset.desc;
         let eventos = card.dataset.eventos;
     //console.log(nomeMalware,img,perigo,subclasse,descricao,eventos);
-    
-    
+
     localStorage.setItem("card", JSON.stringify({
         nome:nomeMalware,
         img:img,
@@ -45,10 +46,20 @@ cards.forEach(card=>{
         eventos:eventos
     }));
 
-
-
 window.location.href="card.html";
     });
+
+  
+  let nivelCor = medidorPerigo(card.dataset.perigo);
+  let corPerigo = card.querySelector(".corPerigo");
+  corPerigo.style.color = nivelCor.cor;
+
+  let medidor = card.querySelector(".nivelP");
+  medidor.style.color = nivelCor.cor;
+  medidor.textContent = nivelCor.perigo;
+
+
+
 });
 
 

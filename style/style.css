@@ -40,6 +40,10 @@ section{
     display: flex;
     flex-direction: column;
 }
+footer{
+    margin:30px;
+    text-align: center;
+}
 .leitura{
     padding:  0 0 0 20px;
 }
@@ -87,6 +91,7 @@ p{
     justify-content: center;
 }
 #explorar{
+    cursor:pointer;
     height: 80px;
     width: 150px;
     border-radius: 12px;
@@ -103,6 +108,7 @@ p{
    gap:40px;
 }
 .card{
+    cursor: pointer;
     position:relative;
     display:flex;
     flex-direction: column;
@@ -130,9 +136,15 @@ p{
     width: 70%;
 }
 .perigo{
+display: flex;
+justify-content: space-around;
+width: 80%;
 position:absolute;
 bottom:5px;
 font-weight: bolder;
+}
+.nivelP{
+   text-align: end;
 }
 
 /*NAVBAR CARD*/
@@ -174,6 +186,25 @@ font-weight: bolder;
 .perigoDado{
 font-size: 1.4rem;
 font-weight: bolder;
+}
+.medidor{
+    display: flex;
+    justify-content: center;
+    width: 80%;
+}
+.cardsubclasse{
+    font-style: italic;
+    font-weight: 440;
+}
+.cardName{
+    color:#1bd64d;
+}
+.tag{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 0 0 15px 0;
+    gap:4px;
 }
 .cardsubclasse{
     text-align: center;

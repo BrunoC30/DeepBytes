@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style/style.css">
-    <link rel="stylesheet" href="style/resposividade.css">
+    <link rel="stylesheet" href="style/anim.css">
     <title>darkBytes</title>
 </head>
 <body>
@@ -48,61 +48,84 @@
 
             <div class="card"
             data-subclasse="o infestador"
-            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
-            data-eventos="melissa(1999),MyDoom(2004)"
+            data-desc=" Uma entidade digital autônoma capaz de se espalhar rapidamente entre dispositivos e redes sem depender da ação do usuário. Diferente dos vírus tradicionais, o worm não precisa se anexar a arquivos para continuar sua propagação.
+                        Sua principal força está na velocidade: uma única infecção pode comprometer dezenas de sistemas em poucos minutos, consumindo recursos e abrindo caminho para ameaças ainda maiores."
+            data-eventos="Melissa virus outbreak (1999), ILOVEYOU outbreak (2000)"
             data-perigo="+ + +"
             >
                 <h3 class="nomeMalware">Vírus</h3>
                 <img src="imgs/malwares/virus.jpg" alt="malware" class="imgMalware">
-                <p class="perigo">Perigo: <span>+ + +</span> </p>
+                <div class="perigo">
+                    <p class="">Perigo: <span class="corPerigo">+ + +</span> </p>
+                    <p class="nivelP">Médio</p>
+                </div>
             </div>
 
             <div class="card"
             data-subclasse="o sesquestrador"
-            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
-            data-eventos="melissa(1999),MyDoom(2004)"
-            data-perigo="+ + +"
+            data-desc=" Uma das entidades digitais mais perigosas já registradas. O ransomware invade o sistema e bloqueia o acesso a arquivos importantes, utilizando criptografia para impedir que a vítima recupere seus próprios dados.
+                        Após o ataque, uma exigência aparece: pagar o resgate — normalmente em criptomoedas — em troca da possível devolução dos arquivos. Em muitos casos, mesmo após o pagamento, os dados jamais são recuperados."
+            data-eventos="WannaCry ransomware attack (2017), Colonial Pipeline cyberattack (2021)"
+            data-perigo="+ + + + +"
             >
                 <h3 class="nomeMalware">RansomWare</h3>
                 <img src="imgs/malwares/RansomWare.jpg" alt="malware" class="imgMalware">
-                <p class="perigo">Perigo: <span>+ + +</span> </p>
+                 <div class="perigo">
+                    <p class="">Perigo: <span class="corPerigo">+ + + + +</span> </p>
+                    <p class="nivelP">Médio</p>
+                </div>
             </div>
 
             <div class="card"
             data-subclasse="o traidor"
-            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
-            data-eventos="melissa(1999),MyDoom(2004)"
-            data-perigo="+ + + + +"
+            data-desc=" Uma entidade digital baseada em engano. O trojan se disfarça de programa legítimo, arquivo útil ou atualização confiável para convencer o usuário a permitir sua entrada no sistema.
+                        Diferente de outras ameaças, ele não depende de força ou velocidade. Seu principal método é manipular a confiança da vítima. Uma vez executado, pode abrir portas para espionagem, roubo de dados ou instalação de outros malwares."
+            data-eventos="Zeus malware campaign (2007), Emotet malware outbreak (2014)"
+            data-perigo="+ + + +"
             >
                 <h3 class="nomeMalware">Trojan</h3>
                 <img src="imgs/malwares/trojan.jpg" alt="malware" class="imgMalware">
-                <p>Perigo: <span class="perigo">+ + + + +</span> </p>
+                 <div class="perigo">
+                    <p class="">Perigo: <span class="corPerigo">+ + +</span> </p>
+                    <p class="nivelP">Médio</p>
+                </div>
             </div>
 
             <div class="card"
-            data-subclasse="o escondido"
-            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
-            data-eventos="melissa(1999),MyDoom(2004)"
+            data-subclasse="o infiltrado"
+            data-desc=" Uma entidade digital furtiva especializada em observar silenciosamente a atividade do usuário. Diferente de ameaças destrutivas, o spyware prefere permanecer oculto, coletando informações pessoais sem levantar suspeitas.
+                        Enquanto o sistema aparenta funcionar normalmente, essa ameaça pode registrar hábitos de navegação, capturar dados sensíveis e monitorar tudo o que acontece em segundo plano."
+            data-eventos="Pegasus spyware scandal (2021), FinFisher surveillance controversy (2014)"
             data-perigo="+ + +"
             >
                 <h3 class="nomeMalware">SpyWare</h3>
                 <img src="imgs/malwares/spyware.jpg" alt="malware" class="imgMalware">
-                <p class="perigo">Perigo: <span>+ + +</span> </p>
+                 <div class="perigo">
+                    <p class="">Perigo: <span class="corPerigo">+ + +</span> </p>
+                    <p class="nivelP">Médio</p>
+                </div>
             </div>
 
             <div class="card"
             data-subclasse="a praga"
-            data-desc="Uma entidade digital parasita que se prende a arquivos legítimos, aguardando silenciosamente pela próxima execução. Ao ser ativado, começa a contaminar outros arquivos do sistema, espalhando corrupção por onde passa."
-            data-eventos="melissa(1999),MyDoom(2004)"
-            data-perigo="+ + +"
+            data-desc=" Uma entidade digital autônoma capaz de se espalhar rapidamente entre dispositivos e redes sem depender da ação do usuário. Diferente dos vírus tradicionais, o worm não precisa se anexar a arquivos para continuar sua propagação.
+                        Sua principal força está na velocidade: uma única infecção pode comprometer dezenas de sistemas em poucos minutos, consumindo recursos e abrindo caminho para ameaças ainda maiores."
+            data-eventos="Mydoom outbreak (2004), SQL Slammer outbreak (2003)"
+            data-perigo="+ + + +"
             >
                 <h3 class="nomeMalware">Worm</h3>
                 <img src="imgs/malwares/worm.jpg" alt="malware" class="imgMalware">
-                <p class="perigo">Perigo: <span>+ + + +</span> </p>
+                 <div class="perigo">
+                    <p class="">Perigo: <span class="corPerigo">+ + +</span> </p>
+                    <p class="nivelP">Médio</p>
+                </div>
             </div>
 
         </section>
     </main>
+    <footer>
+        DeepBytes © 2026 Criado por Bruno Carvalho | BrunoC30
+    </footer>
 </body>
 <script src="scripts/animation.js" type="module"></script>
 <script src ="scripts/script.js" type="module"></script>
