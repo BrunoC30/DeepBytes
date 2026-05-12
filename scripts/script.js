@@ -52,6 +52,7 @@ window.location.href="card.html";
   
   let nivelCor = medidorPerigo(card.dataset.perigo);
   let corPerigo = card.querySelector(".corPerigo");
+  corPerigo.textContent = card.dataset.perigo;
   corPerigo.style.color = nivelCor.cor;
 
   let medidor = card.querySelector(".nivelP");
